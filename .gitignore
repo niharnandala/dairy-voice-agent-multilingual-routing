@@ -12,6 +12,10 @@ venv/
 
 # knowledge data: downloaded publications and their text stay off github
 # (sources.csv lists the official links, the pipeline rebuilds the rest)
-data/knowledge/raw/
-data/knowledge/extracted/
-data/knowledge/processed/
+data/knowledge/raw/*
+data/knowledge/extracted/*
+data/knowledge/processed/*
+# but the README in each of them goes up, so people know what's inside
+!data/knowledge/raw/README.md
+!data/knowledge/extracted/README.md
+!data/knowledge/processed/README.md
