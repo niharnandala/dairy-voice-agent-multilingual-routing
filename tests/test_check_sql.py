@@ -1,8 +1,8 @@
-from app.database import check_sql
+from app.tools.farm_db import check_sql
 
 # each line is a query and what I expect, True means it should be allowed
 
-from app.database import check_sql
+from app.tools.farm_db import check_sql
 
 # each line is a query and what I expect, True means it should be allowed
 cases = [

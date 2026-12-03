@@ -80,11 +80,5 @@ CREATE INDEX ON vaccinations (next_due_date);
 CREATE INDEX ON breeding_records (cow_id, outcome);
 CREATE INDEX ON health_records (cow_id, record_date);
 
--- read-only user for the agent, so generated SQL can never change data..
-DO $$
-BEGIN
-    IF NOT EXISTS (SELECT FROM pg_roles WHERE rolname = 'farm_agent_ro') THEN
-        CREATE ROLE farm_agent_ro LOGIN PASSWORD 'here i hided the password';
-    END IF;
-END $$;
-GRANT SELECT ON ALL TABLES IN SCHEMA public TO farm_agent_ro;
+-- the agent's read-only login is created in 03_agent_login.template.sql
+

@@ -1,0 +1,28 @@
+title: Mobile veterinary units and the 1962 animal helpline
+source_type: synthesized (written for this project from the official references below; not an original publication)
+references:
+  - Vikaspedia, Mobile Veterinary Units (ESVHD-MVU) - https://en.vikaspedia.in/viewcontent/agriculture/livestock/mobile-veterinary-units
+  - DAHD, Livestock Health and Disease Control leaflet - https://dahd.gov.in/sites/default/files/2023-07/LHDC-Leaflet-E.pdf
+  - PIB, Union Minister inaugurates Mobile Veterinary Units, helpline 1962 (May 2022) - https://legalitysimplified.com/wp-content/uploads/2022/05/PIB1823690.pdf
+written: 2026-12-02
+vet_reviewed: no
+
+MOBILE VETERINARY UNITS (MVU) AND TOLL-FREE NUMBER 1962
+
+What it is
+Under the Livestock Health and Disease Control scheme, the Government of India funds Mobile Veterinary Units in the states, roughly one vehicle for every one lakh livestock. Each unit is a vehicle with a veterinarian, a para-veterinarian and a driver-cum-attendant, with medicines and equipment.
+
+How to call
+Farmers call the toll-free animal helpline number 1962. The call goes to a state call centre, where veterinarians take the details, give immediate advice, and send the nearest mobile unit to the farmer's place. Calls are prioritised by how urgent the case is.
+
+What the unit can do at the doorstep
+Diagnosis and treatment of sick animals, vaccination, artificial insemination, minor surgery, and advice to farmers.
+
+Working hours and charges
+Timings and charges are set by each state. Some states run the service round the clock, some during fixed hours, and some charge a small fee. Ask the local veterinary hospital about your state.
+
+Important
+In an emergency (animal down and unable to get up, heavy bleeding, difficult calving, bloat, suspected poisoning), call 1962 or the nearest veterinary doctor immediately. Do not wait.
+
+Do not confuse
+NDDB also has a farmers' app and a ration balancing software that carry the name "1962". The helpline number 1962 is for calling veterinary help.

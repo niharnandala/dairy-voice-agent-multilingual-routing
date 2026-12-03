@@ -1,4 +1,5 @@
-from app.database import run_query
+# use farm-agent-ro to run queries to test it wther its actually working as expected
+from app.tools.farm_db import run_query
 
 # 1 and 2, the farmer id decides what I see
 print("FM001 cows ->", run_query("select count(*) from cows", "FM001"))

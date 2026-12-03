@@ -10,7 +10,7 @@ Built by Nihar Nandala
 
 ## status
 
-I am building this now. The working demo goes live on **Monday, 30 November 2026**. Until then this repo has the idea page and this README, and I will push the code as I build it.
+I am building this now. Done so far: the farm database with row-level security, the safe query layer, a 50-question test of the AI's SQL (gpt-oss-120b chosen), the marketplace sales data, and the knowledge sources. Next: the knowledge search (RAG), the agent loop and the voice.
 
 ## what happens on 1 call
 

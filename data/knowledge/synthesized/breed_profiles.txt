@@ -1,0 +1,81 @@
+title: Dairy breeds found on Indian farms - profiles and how to choose
+source_type: synthesized (written for this project from the references below; not an original publication)
+references:
+  - NDDB Dairy Knowledge Portal, Sahiwal - https://dairyknowledge.in/dkp/article/sahiwal
+  - NDDB Dairy Knowledge Portal, Gir - https://dairyknowledge.in/dkp/article/gir
+  - NDDB Dairy Knowledge Portal, Red Sindhi - https://dairyknowledge.in/dkp/article/red-sindhi
+  - NDDB Dairy Knowledge Portal, Murrah - https://dairyknowledge.in/dkp/node/1244
+  - ICAR-CCARI, Buffalo - https://ccari.icar.gov.in/dss/buffalo.html
+  - TNAU Agritech, Indigenous cattle breeds - https://agritech.tnau.ac.in/animal_husbandry/animhus_cattle%20_breed_indigenous.html
+  - TNAU Agritech, Crossbreds (TANUVAS) - https://agritech.tnau.ac.in/animal_husbandry/animhus_cattle%20_breed_cross.html
+  - Indian Journal of Animal Sciences, Kankrej under AICRP on Cattle - https://epubs.icar.org.in/index.php/IJAnS/article/download/78297/32221/346755
+written: 2026-12-02
+vet_reviewed: no
+note: milk yields below are breed averages reported in these sources. A single animal can give much more or much less depending on feeding and care.
+
+MURRAH (BUFFALO)
+Other names: Delhi, Kundi, Kali.
+Home tract: Hisar, Rohtak, Jind and Gurgaon districts of Haryana, and Delhi. Graded Murrah buffaloes are now found all over India.
+Looks: jet black, tightly curled horns, short and fine head in females, broad hips.
+Milk: 1003 to 2057 kg per lactation, average about 1752 kg, with 6.9 to 8.3% fat (average 7.3%). Buffalo milk fetches more money because of its high fat.
+Breeding: age at first calving about 36 to 45 months on good farms (often later in villages); interval between calvings about 450 to 500 days.
+Use: the most important dairy buffalo of India; Murrah bulls are widely used to improve local buffaloes.
+
+SAHIWAL (COW)
+Other names: Lambi Bar, Lola, Montgomery, Multani, Teli.
+Home tract: Ferozepur and Amritsar in Punjab and Sri Ganganagar in Rajasthan; named after the Sahiwal area of Montgomery district (now in Pakistan).
+Looks: brownish red, from mahogany red-brown to greyish red, sometimes with white patches; loose skin, well developed udder, short horns.
+Milk: average about 2325 kg per lactation (range 1600 to 2750 kg); much higher in selected herds.
+Use: one of the best indigenous dairy breeds; does well in hot conditions.
+
+GIR (COW)
+Other names: Bhodali, Desan, Gujarati, Kathiawari, Sorthi, Surati.
+Home tract: Saurashtra region of Gujarat (Gir forest).
+Looks: red or speckled red; peculiar horns that curve back and then up, giving a half-moon look; long, pendulous ears folded like a leaf.
+Milk: average about 2110 kg per lactation, with about 4.6% fat (range 3.9 to 5.1%).
+Use: milk, and the bullocks for heavy work. Known for tolerance to stress conditions and resistance to tropical diseases, and for giving milk on less feed.
+
+RED SINDHI (COW)
+Other names: Malir, Red Karachi, Sindhi.
+Home tract: Sindh province (now in Pakistan). Kept mainly in organised farms in India and not common in villages.
+Looks: dark red, sometimes small white patches; thick horns that come out sideways and curve up.
+Milk: 1100 to 2600 kg per lactation, average about 1840 kg, with 4 to 5.2% fat.
+Use: heat tolerant milch breed.
+
+RATHI (COW)
+Home tract: Bikaner, Jaisalmer and Sri Ganganagar in Rajasthan.
+Use: one of the few defined indigenous milch breeds of India, suited to dry, hot regions.
+
+KANKREJ (COW)
+Home tract: Gujarat and the adjoining part of Rajasthan.
+Looks: silver grey to iron grey, large lyre-shaped horns; known for a peculiar gait.
+Use: dual purpose. Bullocks are fast, powerful draught animals; cows are fair milkers. In the AICRP improvement programme in its home tract, recorded cows averaged about 2600 kg in 305 days.
+
+HARIANA (COW)
+Home tract: Rohtak, Hisar and Gurgaon in Haryana.
+Looks: white or light grey, short horns.
+Milk: fair milkers, about 600 to 800 kg per lactation.
+Use: dual purpose, mainly valued for strong bullocks.
+
+ONGOLE (COW)
+Other name: Nellore.
+Home tract: Guntur, Prakasam and nearby districts of Andhra Pradesh.
+Looks: large, heavy, muscular body, white or grey, short stumpy horns, well developed hump.
+Use: mainly a draught breed; milk yield is moderate.
+
+HF CROSSBRED (HOLSTEIN FRIESIAN CROSS)
+Made by crossing local or indigenous cows with Holstein Friesian semen.
+Milk: the highest milk volume among common farm cows, but lower fat percentage.
+Care: less tolerant to heat and less resistant to tropical diseases than Jersey crosses; better suited to cooler areas. In hot regions it needs shade, cooling, plenty of water and good feeding to keep milk up.
+
+JERSEY CROSSBRED
+Made by crossing local or indigenous cows with Jersey semen.
+Milk: in the first generation, usually two to three times the milk of the local cow; higher fat than HF crosses.
+Care: medium sized, better heat tolerance than other exotic crosses and well adapted to the tropical plains. High yielders still suffer in strong summer heat and need cooling.
+
+HOW TO CHOOSE A BREED
+- Hot and dry area, limited feed: indigenous milch breeds (Sahiwal, Gir, Red Sindhi, Rathi) tolerate heat and disease better and need less costly feeding, but give less milk than crossbreds.
+- Good feed, water and care available, and milk sold by volume: HF crossbred gives the most milk; Jersey crossbred is the safer crossbred for hot plains.
+- Milk sold by fat: buffaloes such as Murrah give fewer litres than an HF cross but much higher fat, so the milk earns more per litre.
+- Buy from the breeding tract or a known breeder, and check the animal's milk over two milkings before paying.
+- Follow the state breeding policy and ask the local veterinary or AI worker which semen is recommended.

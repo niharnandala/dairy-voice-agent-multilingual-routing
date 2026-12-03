@@ -1,0 +1,11 @@
+# database
+psycopg2-binary
+python-dotenv
+
+# ai
+groq
+
+# knowledge pipeline (pdf text, ocr)
+pymupdf
+pytesseract
+pillow

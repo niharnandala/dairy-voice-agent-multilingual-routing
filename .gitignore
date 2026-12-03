@@ -3,3 +3,15 @@
 *.env
 .vscode/
 *.session.sql
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# knowledge data: downloaded publications and their text stay off github
+# (sources.csv lists the official links, the pipeline rebuilds the rest)
+data/knowledge/raw/
+data/knowledge/extracted/
+data/knowledge/processed/

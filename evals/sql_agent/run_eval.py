@@ -1,10 +1,10 @@
-# tests/try_groq_tools.py
+# evals/sql_agent/run_eval.py
 # sends the 50 test questions to the AI, runs the SQL it writes,
 # compares it with my expected answer, prints a score and the timings, and saves the run.
 #
-# run:  python -m tests.try_groq_tools <model> <key name in .env>
-# e.g.  python -m tests.try_groq_tools openai/gpt-oss-120b GROQ_API_KEY
-#       python -m tests.try_groq_tools openai/gpt-oss-20b GROQ_API_KEY_2
+# run:  python -m evals.sql_agent.run_eval <model> <key name in .env>
+# e.g.  python -m evals.sql_agent.run_eval openai/gpt-oss-120b GROQ_API_KEY_1
+#       python -m evals.sql_agent.run_eval openai/gpt-oss-20b GROQ_API_KEY_2
 
 import os, sys, csv, json, time
 from decimal import Decimal
@@ -12,12 +12,13 @@ from dotenv import load_dotenv
 import groq
 from groq import Groq
 
-from app.database import run_query
-from prompts.prompts import PROMPT
+from app.tools.farm_db import run_query
+from app.agent.prompts import PROMPT
+from app import config
 
 load_dotenv()
 
-MODEL = sys.argv[1] if len(sys.argv) > 1 else "openai/gpt-oss-120b"
+MODEL = sys.argv[1] if len(sys.argv) > 1 else config.AGENT_MODEL
 KEY_NAME = sys.argv[2] if len(sys.argv) > 2 else "GROQ_API_KEY_1"
 client = Groq(api_key=os.getenv(KEY_NAME))
 
@@ -108,7 +109,7 @@ def compare(check, gold_rows, agent_rows):
 
 # ---------- run the test ----------
 
-questions = list(csv.DictReader(open("tests/test_questions.csv", encoding="utf-8-sig")))
+questions = list(csv.DictReader(open("evals/sql_agent/questions.csv", encoding="utf-8-sig")))
 print("model:", MODEL, "| key:", KEY_NAME, "| prompt length:", len(PROMPT), "| questions:", len(questions))
 
 results = []
@@ -229,7 +230,7 @@ if total_prompt:
     print("cache hit rate:", round(100 * sum(r["cached_tokens"] for r in results) / total_prompt), "%")
 
 # save this run, named after the model, so runs can be compared later
-name = "tests/results_" + MODEL.replace("/", "_") + ".csv"
+name = "evals/sql_agent/results/" + time.strftime("%Y-%m-%d") + "_" + MODEL.replace("/", "_") + ".csv"
 with open(name, "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=list(results[0].keys()))
     w.writeheader()

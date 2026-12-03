@@ -1,0 +1,29 @@
+title: Pashu Mandi platform policy - listing and inspection (SAMPLE)
+source_type: sample policy written for this demo; not a real company policy
+references: none (invented for the demo; to be replaced with the platform's real policy)
+written: 2026-12-02
+
+SAMPLE POLICY: LISTING AN ANIMAL FOR SALE
+
+Who can list
+Any registered farmer with a verified mobile number can list cattle or buffaloes that they own.
+
+Information required for each listing
+- Species, breed, age, and number of calvings.
+- Current milk per day (average of morning and evening), and whether the animal is pregnant (with months, if known).
+- Ear tag number, if tagged.
+- At least three clear photos (front, side, udder) and one short video of the animal walking.
+- Vaccination and health records, if available.
+- Asking price.
+
+Rules
+- Only animals for dairy or breeding purposes may be listed. Listing animals for slaughter is not allowed.
+- Information must be true. Overstating milk yield or hiding a disease leads to removal of the listing and may lead to account suspension.
+- Sick animals, animals under treatment, and animals in the last month of pregnancy cannot be listed.
+
+Inspection
+- Buyers are encouraged to see the animal and measure the milk over two milkings before paying.
+- The platform may offer a paid inspection by a partner veterinarian, who checks health, age by teeth, pregnancy status and udder health and gives a report.
+
+Listing duration
+A listing stays active for 30 days and can be renewed. The seller must mark it as sold once the animal is sold.

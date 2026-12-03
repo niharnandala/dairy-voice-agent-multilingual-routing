@@ -1,0 +1,26 @@
+title: Why milk yield drops - common causes to check
+source_type: synthesized (written for this project from the references below; not an original publication)
+references:
+  - NDDB, Handbook of Good Dairy Husbandry Practices (feeding, mastitis, heat stress sections) - https://dairyknowledge.in/article/handbook-good-dairy-husbandry-practices-english
+  - ICRISAT, Scientific Dairy Farming Practices for the Semi-Arid Tropics (How to beat the heat in summer) - https://oar.icrisat.org/11179/1/Final%20Dairy%20Farming%20Practices.pdf
+  - ICAR-NDRI study on heat stress in Jersey crossbred cows (Indian Journal of Animal Sciences, 2023) - https://epubs.icar.org.in/index.php/IJAnS/article/download/119779/52018/379780
+written: 2026-12-02
+vet_reviewed: no
+
+COMMON REASONS A COW OR BUFFALO GIVES LESS MILK
+
+1. Stage of lactation: milk rises for about the first 1 to 2 months after calving, then slowly falls every month. A steady slow fall late in lactation is normal.
+2. Feeding: less green fodder, a sudden change of feed, not enough concentrate for the milk she gives, or no mineral mixture. Feed should match the milk yield.
+3. Water: milk is mostly water. Too little clean drinking water quickly lowers milk, especially in summer.
+4. Heat stress: in hot, humid weather animals eat less and pant; high yielding crossbred cows are affected most. Give shade, cool water, fans or sprinklers, and feed in the cooler hours.
+5. Mastitis: swollen, hot or painful udder, clots or watery milk, or no visible sign but lower milk (subclinical mastitis). Check every quarter.
+6. Illness: any fever or disease (for example foot-and-mouth disease, lumpy skin disease, tick fever) lowers milk sharply.
+7. Worms and ticks: heavy worm or tick load reduces feed use and milk.
+8. Heat (oestrus) and pregnancy: milk may drop for a day or two when the animal comes into heat, and falls in late pregnancy.
+9. Stress: a change of shed, new animals, transport, rough handling, a new milker, or irregular milking times.
+10. Incomplete milking: not milking out fully or irregular milking times reduce milk over time.
+
+WHAT TO DO
+- Note when the drop started and whether it is one animal or many.
+- Check feed, water, shade and the udder first.
+- If the animal has fever, stops eating, has udder changes, or the drop is sudden and large, call the veterinary doctor.

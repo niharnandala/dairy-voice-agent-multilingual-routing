@@ -1,0 +1,37 @@
+title: Livestock insurance for cattle and buffalo
+source_type: synthesized (written for this project from the official references below; not an original publication)
+references:
+  - Vikaspedia, Livestock Insurance: an introduction (National Livestock Mission) - https://en.vikaspedia.in/viewcontent/schemesall/schemes-for-farmers/livestock-insurance-an-introduction?lgn=en
+  - Vikaspedia, Livestock insurance (NLM guidelines) - https://en.vikaspedia.in/agriculture/agri-insurance/livestock-insurance
+  - DAHD reply on livestock insurance, beneficiary share reduced to 15% - https://dahd.gov.in/sites/default/files/2025-04/LSQ4923.pdf
+  - Puducherry NLM Risk Management and Insurance Scheme, application form - https://ahd.py.gov.in/sites/default/files/nlm-application-english.pdf
+written: 2026-12-02
+vet_reviewed: no
+
+LIVESTOCK INSURANCE UNDER THE NATIONAL LIVESTOCK MISSION
+
+What it is
+Livestock insurance is part of the Risk Management component of the National Livestock Mission (NLM). It pays the farmer when an insured animal dies of disease, accident or another cause covered by the policy. It is run by the State Animal Husbandry Department or the State Implementing Agency (for example the State Livestock Development Board), together with an insurance company chosen by the state.
+
+Which animals
+Milch cattle and buffaloes (indigenous and crossbred) are covered, along with other livestock. The basic unit is one "cattle unit": 1 cattle, or 1 buffalo, or 10 sheep, goats or pigs.
+
+How much the farmer pays
+The beneficiary share of the premium is 15% for all categories of farmers and all areas. Earlier it was 20 to 50%. The rest of the premium is paid by the government. In normal states the government part is shared between the Centre and the State; in north-eastern and Himalayan states the Centre pays a larger part.
+The subsidy is given for up to 5 cattle units per beneficiary under the central guidelines; some states allow more, so check with the local office.
+The premium rate itself is capped (in the national guidelines, not more than 4.5% a year in normal areas for annual policies). Policies can be for 1 year or for 3 years.
+
+Value insured
+The animal is insured for its current market value, as assessed at the time of insurance.
+
+How to apply
+1. Contact the local veterinary hospital or the Veterinary Assistant Surgeon, or the District Animal Husbandry office.
+2. Fill the application form. Forms ask for the farmer's name as in Aadhaar, father's or husband's name, address, and for each animal: type (cow or buffalo), age and ear tag number. A passport photo is usually needed.
+3. Each insured animal must carry an ear tag, and the veterinarian examines the animal and certifies its health and value.
+4. Pay the beneficiary share. The insurance cover starts once the share is paid to the insurance company.
+
+When an insured animal dies
+Inform the insurance company and the veterinary officer quickly. A post-mortem by a veterinarian and the ear tag are normally needed for the claim. Do not remove the ear tag. Keep the policy papers safe.
+
+Note
+Exact premium amounts, the number of animals allowed and the claim steps differ from state to state. Ask the local animal husbandry office for the current rules in your state.

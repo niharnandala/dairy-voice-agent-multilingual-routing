@@ -1,0 +1,42 @@
+title: Pneumonia in calves
+source_type: synthesized (written for this project from the references below; not an original publication)
+references:
+  - Veterinary extension note on calf diseases (calf pneumonia: causes, prevention) - https://shikshanatsvu.org/?p=4223
+  - Verma H. (2009) Pneumonia: an important factor for calf mortality (AGRIS) - https://agris.fao.org/search/en/records/64724d6f53aa8c8963059cba
+  - Lorenz I. et al., Calf health from birth to weaning III: housing and management of calf pneumonia - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3220626/
+written: 2026-12-02
+vet_reviewed: no
+
+CALF PNEUMONIA
+
+What it is
+Pneumonia is an infection and inflammation of the lungs. It is one of the main causes of death and poor growth in young calves, especially in the first months of life. Calves that survive a serious attack may grow slowly and give less milk later in life.
+
+Signs
+- Calf is dull, drinks or eats less, stands away from the others with the head down.
+- Fever.
+- Fast or difficult breathing, sometimes with the mouth open.
+- Cough, especially when the calf moves or when the throat is gently pressed.
+- Discharge from the nose and eyes.
+- Sometimes diarrhoea at the same time.
+The first sign is often only that the calf is drinking less. By the time cough and hard breathing are clear, the disease is already advanced.
+
+Causes and risk factors
+Several germs together cause pneumonia, but these conditions make calves catch it:
+- Calf did not get enough colostrum soon after birth.
+- Crowding many calves together.
+- Poor ventilation: damp, smelly air with ammonia from urine, or cold draughts at calf level.
+- Big changes between day and night temperature, wet bedding, cold rainy weather.
+- Stress from transport, weaning or mixing with other calves.
+
+What to do
+- Separate the sick calf, keep it in a dry, clean, draught-free place.
+- Make sure it keeps drinking.
+- Call the veterinary doctor early; early treatment saves most calves. Treatment is decided by the veterinarian.
+
+Prevention
+- Feed colostrum within the first hours of birth.
+- Do not overcrowd; give each calf enough dry bedded space.
+- Good ventilation without draughts at calf height; replace wet bedding often.
+- Protect young calves from cold wind and rain.
+- Keep pens clean; follow the deworming and vaccination schedule advised by the veterinarian.

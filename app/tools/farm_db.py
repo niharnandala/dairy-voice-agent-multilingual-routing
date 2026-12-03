@@ -1,19 +1,6 @@
-from json import load
-import os
-import psycopg2
-from dotenv import load_dotenv
 import re
 
-
-#i dont wanna spill my secret information and paswords here.so i am gonna load it here using dotenv.
-load_dotenv()
-
-def get_connection():
-
-    url=os.getenv("DATABASE_URL_AGENT")
-    if not url:
-        raise RuntimeError("Database url agent is missing in my .env file")
-    return psycopg2.connect(url)
+from app.db.connection import get_farm_connection
 
 
 
@@ -68,7 +55,7 @@ def run_query(sql,farmer_id,max_rows=200):
 
     clean = sql.strip().rstrip(";")
     wrapped = "select * from (" + clean + ") as q limit " + str(max_rows + 1)
-    conn=get_connection()
+    conn=get_farm_connection()
 
     try:
         cur=conn.cursor()
@@ -94,9 +81,3 @@ def run_query(sql,farmer_id,max_rows=200):
     finally:
         # closing ends the transaction, so the farmer id is gone and cannot leak to the next call
         conn.close()
-
-
-
-
-    
-

@@ -1,0 +1,35 @@
+title: Rules for transporting cattle and buffaloes
+source_type: synthesized (written for this project from the official references below; not an original publication)
+references:
+  - Transport of Animals Rules, 1978 (Animal Welfare Board of India) - https://awbi.gov.in/uploads/regulations/163309961689TRANSPORT%20OF%20ANIMALS,%20RULES,%201978.pdf
+  - Transport of Animals (Amendment) Rules, 2009 (space per animal, Rule 50) - https://awbi.gov.in/uploads/regulations/163310006021Transport of Animals (Amendment) Rules, 2009.pdf
+  - Certificate under Rule 96, cattle transported by road (AWBI) - https://awbi.gov.in/uploads/circular/163282273964transcert.pdf
+written: 2026-12-02
+vet_reviewed: no
+
+MOVING CATTLE AND BUFFALOES SAFELY AND LEGALLY
+
+The Transport of Animals Rules, 1978 (amended in 2001 and 2009), made under the Prevention of Cruelty to Animals Act, 1960, set the rules for moving cows, bulls, bullocks, buffaloes and calves by road or rail.
+
+Before the journey
+- A qualified veterinary surgeon must certify that each animal is fit to travel and is not suffering from any infectious, contagious or parasitic disease (Rule 47).
+- Veterinary first-aid equipment must go with each batch of cattle (Rule 48).
+- For road transport, the certificate form lists each animal's species, breed, age as judged by teeth, sex and description, and confirms that feed, water and milking arrangements have been made.
+- Pregnant animals and young animals must not be mixed with other animals during transport, and different classes of animals must not be mixed.
+
+Space in the vehicle (Rule 50, as amended in 2009)
+The average floor space per animal is fixed by weight:
+- up to 200 kg: 1 square metre per animal
+- 200 to 300 kg: 1.2 square metres
+- 300 to 400 kg: 1.4 square metres
+- above 400 kg: 2 square metres
+Overcrowding is not allowed.
+
+The vehicle
+The vehicle must carry a clearly visible "ANIMAL CARRIER" board. It should have a non-slip floor, sides high enough, protection from sun and rain, and enough air.
+
+During the journey
+Give water and feed at suitable intervals, milk lactating animals, and do not transport animals that are sick, very weak, or about to give birth.
+
+State laws
+Many states have their own cattle protection and transport laws, which may need an additional permit, especially for moving cattle to another state. Check with the local animal husbandry or police office before moving animals.
