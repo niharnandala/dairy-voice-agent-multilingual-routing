@@ -3,23 +3,23 @@ source_type: sample policy written for this demo; not a real company policy
 references: none (invented for the demo; to be replaced with the platform's real policy)
 written: 2026-12-02
 
-SAMPLE POLICY: PAYMENT, SAFETY AND DISPUTES
+## SAMPLE POLICY: PAYMENT, SAFETY AND DISPUTES
 
-How payment works
+## How payment works
 - The buyer pays through the platform. The money is held by the platform until the buyer confirms that the animal has been received in good condition.
 - After the buyer confirms, or 48 hours after delivery if no complaint is raised, the money is sent to the seller's bank account, usually within 2 working days.
 - Paying the seller in cash or directly outside the platform is at the buyer's own risk and is not covered by these protections.
 
-Staying safe from fraud
+## Staying safe from fraud
 - Never pay an advance to anyone before seeing the animal or its inspection report.
 - The platform will never ask for your OTP, PIN or bank password on a call. Do not share them.
 - Be careful of very low prices, sellers who refuse a video call or visit, and requests to pay into a personal account.
 - Report suspicious listings or calls using the "Report" button.
 
-Disputes
+## Disputes
 - If the animal is not as described (wrong breed, much lower milk, hidden disease, not pregnant when listed as pregnant), the buyer must raise a complaint within 48 hours of delivery, with photos or a video.
 - The platform reviews the complaint, may ask for a veterinary report, and decides on a refund, partial refund or return.
 - Transport costs and the animal's welfare during return are agreed between buyer and seller under the platform's guidance.
 
-Transport
+## Transport
 Animals must be transported following the Transport of Animals Rules, with a veterinary fitness certificate.

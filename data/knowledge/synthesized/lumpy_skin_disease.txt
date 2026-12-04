@@ -8,15 +8,15 @@ references:
 written: 2026-12-02
 vet_reviewed: no
 
-LUMPY SKIN DISEASE
+## LUMPY SKIN DISEASE
 
-Cause
+## Cause
 Lumpy skin disease is an infectious viral disease of cattle and buffaloes caused by a capripox virus (family Poxviridae), related to the goat pox and sheep pox viruses. It does not affect humans.
 
-How it spreads
+## How it spreads
 Mainly through biting insects: mosquitoes, biting flies and ticks. Movement of infected cattle between villages and markets spreads it to new areas.
 
-Signs
+## Signs
 - Fever for 2 to 3 days, sometimes high.
 - Then firm, round nodules (lumps) 2 to 5 cm across appear on the skin all over the body, especially head, neck, legs, udder and genitals.
 - Swollen lymph nodes, watery eyes and nose discharge, swelling of the legs and brisket.
@@ -24,14 +24,14 @@ Signs
 - Nodules may break open and leave deep wounds that heal slowly.
 Most animals recover, but the drop in milk and loss of condition can last a long time. Young calves and high yielding cows may be affected more severely.
 
-What to do
+## What to do
 - Separate the sick animal from the rest of the herd at once.
 - Call the veterinary doctor or the 1962 helpline. Treatment is given by the veterinarian according to the signs.
 - Control flies, mosquitoes and ticks in the shed.
 - Keep wounds clean so flies do not lay eggs in them.
 - Report the case to the local veterinary hospital; LSD is a notifiable disease.
 
-Prevention and vaccination
+## Prevention and vaccination
 - Healthy cattle and buffaloes aged 4 months and above are vaccinated. In India the goat pox vaccine (Uttarkashi strain) has been used, and an indigenous LSD vaccine (Lumpi-ProVacInd) has been developed by ICAR.
 - Only healthy animals are vaccinated. Animals already showing signs are not vaccinated.
 - Vaccinate the herd before the season of insects where possible; the vaccination table in the NDDB handbook lists LSD vaccination annually from 4 months of age.

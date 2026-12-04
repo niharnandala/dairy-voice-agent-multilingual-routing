@@ -6,7 +6,7 @@ references:
 written: 2026-12-02
 vet_reviewed: no
 
-CALL A VETERINARY DOCTOR OR 1962 IMMEDIATELY IF YOU SEE ANY OF THESE
+## CALL A VETERINARY DOCTOR OR 1962 IMMEDIATELY IF YOU SEE ANY OF THESE
 
 1. Animal down and cannot get up, especially in the days around calving, with cold ears, weakness or the head turned to the side. This may be milk fever. It gets worse within hours.
 2. Left side of the belly swollen and tight like a drum, animal restless, breathing hard, kicking at the belly. This is bloat and can kill quickly. Do not let the animal lie flat on its side.
@@ -19,7 +19,7 @@ CALL A VETERINARY DOCTOR OR 1962 IMMEDIATELY IF YOU SEE ANY OF THESE
 9. In calves: severe diarrhoea with weakness, sunken eyes or the calf unable to stand or suck.
 10. Sudden swelling of the throat or body with fever, or several animals falling sick or dying suddenly at the same time; this may be a contagious disease and must be reported.
 
-WHILE WAITING FOR THE DOCTOR
+## WHILE WAITING FOR THE DOCTOR
 - Keep the animal calm, in shade, and away from other animals.
 - Do not pour liquids into the mouth of an animal that is down or cannot swallow; it can go into the lungs.
 - Do not give any medicine on your own unless the doctor tells you to.

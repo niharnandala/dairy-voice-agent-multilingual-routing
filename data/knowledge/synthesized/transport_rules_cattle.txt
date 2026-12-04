@@ -7,11 +7,11 @@ references:
 written: 2026-12-02
 vet_reviewed: no
 
-MOVING CATTLE AND BUFFALOES SAFELY AND LEGALLY
+## MOVING CATTLE AND BUFFALOES SAFELY AND LEGALLY
 
 The Transport of Animals Rules, 1978 (amended in 2001 and 2009), made under the Prevention of Cruelty to Animals Act, 1960, set the rules for moving cows, bulls, bullocks, buffaloes and calves by road or rail.
 
-Before the journey
+## Before the journey
 - A qualified veterinary surgeon must certify that each animal is fit to travel and is not suffering from any infectious, contagious or parasitic disease (Rule 47).
 - Veterinary first-aid equipment must go with each batch of cattle (Rule 48).
 - For road transport, the certificate form lists each animal's species, breed, age as judged by teeth, sex and description, and confirms that feed, water and milking arrangements have been made.
@@ -25,11 +25,11 @@ The average floor space per animal is fixed by weight:
 - above 400 kg: 2 square metres
 Overcrowding is not allowed.
 
-The vehicle
+## The vehicle
 The vehicle must carry a clearly visible "ANIMAL CARRIER" board. It should have a non-slip floor, sides high enough, protection from sun and rain, and enough air.
 
-During the journey
+## During the journey
 Give water and feed at suitable intervals, milk lactating animals, and do not transport animals that are sick, very weak, or about to give birth.
 
-State laws
+## State laws
 Many states have their own cattle protection and transport laws, which may need an additional permit, especially for moving cattle to another state. Check with the local animal husbandry or police office before moving animals.
