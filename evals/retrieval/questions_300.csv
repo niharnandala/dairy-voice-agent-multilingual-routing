@@ -1,0 +1,301 @@
+id,type,split,query,expected_docs,source_chunk
+1,paraphrase,A,why is genomic testing of young bulls and heifers better for improving my herd,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__212
+2,paraphrase,A,which lab in western India tests cattle for TB and Johne's disease,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__030
+3,paraphrase,B,which crops can I mix with cowpea when growing fodder in the monsoon season,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__308
+4,paraphrase,A,"cow's udder quarter has become hard after old mastitis, can it be treated",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__142
+5,paraphrase,A,how should I feed my cow in the first months after calving so she doesn't lose weight,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__237
+6,paraphrase,B,how is silage made in a pit and can it be made in bags or bales,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__261
+7,paraphrase,B,what happens to milk and breeding when cows suffer in hot weather,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__283
+8,paraphrase,B,what things should be checked before and during vaccinating cattle,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__069
+9,paraphrase,A,"how do I know if my buffalo has worms, swelling under the jaw and diarrhoea",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__109
+10,paraphrase,B,"my cow tested positive for Johne's disease, can it be cured or should I remove her",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__076
+11,paraphrase,A,"what to do in the first hour after a calf is born, cleaning nose and cutting the navel cord",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__035
+12,paraphrase,A,how do I score my cow's body condition from her back and hip bones,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__014
+13,paraphrase,B,what is the benefit of making straw into blocks or enriching straw for feed,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__271
+14,paraphrase,B,"cow eating less, foamy dung and low milk fat, what problem is this",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__133
+15,paraphrase,A,"cow has nasal discharge, drooling and cannot get up, how long till she recovers",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__084
+16,paraphrase,A,at what age should calves get their first deworming and how often after that,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__110
+17,paraphrase,A,what are the benefits of feeding a total mixed ration to dairy cows,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__240
+18,paraphrase,B,why is milk productivity of Indian cows still low and how does breeding help,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__185
+19,paraphrase,A,how many kg of green and dry fodder should an adult cow get daily,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__215
+20,paraphrase,B,"cow is limping with foot infection, how to prevent and treat it",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__087
+21,paraphrase,A,what is bypass protein feed and why does it give more milk,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__221
+22,paraphrase,B,which machines can cut fodder and collect straw for small farmers,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__269
+23,paraphrase,A,at what age and how often should cattle be vaccinated against foot and mouth disease,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__045
+24,paraphrase,B,how long does one urea molasses block last and how much mineral mixture per litre of milk,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__304
+25,paraphrase,B,"cow has fever, red urine and anaemia after tick bites, what disease is it",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__099
+26,paraphrase,A,which calves should get the brucellosis vaccine and at what age,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__057
+27,paraphrase,B,can my cattle get rabies from a dog bite and can it spread to people,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__062
+28,paraphrase,A,how to control ticks on new animals and in the cattle shed,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__106
+29,paraphrase,A,"seed rate, spacing and fertilizer for growing fodder crops in kharif",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__278
+30,paraphrase,A,"cow not coming into heat, is there a mineral bolus that helps",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__229
+31,paraphrase,B,why did vaccination fail in my village cattle,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__070
+32,paraphrase,B,what first aid to give when a snake bites my cow,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__300
+33,paraphrase,B,"why are ticks, flies and worms harmful for dairy animals",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__104
+34,paraphrase,A,how to prevent ketosis in cows after calving,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__117
+35,paraphrase,A,"how many grams of mineral mixture for calves, heifers and milking cows",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__226
+36,paraphrase,A,can salmonella spread from cattle to humans through food,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__177
+37,paraphrase,B,"buffalo weak with swelling on legs and abortion after fly bites, what disease",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__101
+38,paraphrase,A,what is TMR and how do I mix all feed together,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__239
+39,paraphrase,A,what is Crimean Congo fever and how do ticks spread it to people,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__183
+40,paraphrase,B,how to reduce flies in the cattle shed,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__102
+41,paraphrase,A,why is good housing important for dairy animals,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__280
+42,paraphrase,A,is bypass fat supplement useful for high yielding cows,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__223
+43,paraphrase,B,daily feed plan for a cow giving 5 litres of milk,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__242
+44,paraphrase,A,"cow has irregular heat cycles, weight loss and swelling of brisket, what could it be",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__162
+45,paraphrase,A,can TB pass between people and cattle,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__172
+46,paraphrase,A,how does urea molasses mineral block help cattle when green fodder is scarce,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__227
+47,paraphrase,A,why should I buy compound cattle feed from the milk union,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__219
+48,paraphrase,A,what are the advantages of artificial insemination over a bull,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__191
+49,paraphrase,B,what is monkey fever KFD and how does it spread through ticks,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__184
+50,paraphrase,B,what causes bloat in cows after grazing lush wet pasture,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__126
+51,paraphrase,A,"how to keep milk yield high after the peak, ratio of roughage to concentrate",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__238
+52,paraphrase,A,"my cow is not conceiving, what counts as infertility and can it be corrected",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__201
+53,paraphrase,A,how much magnesium oxide to give cows at risk of grass tetany,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__115
+54,paraphrase,A,when should I vaccinate my cattle against haemorrhagic septicaemia before monsoon,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__049
+55,paraphrase,A,what should I watch daily to know if my animal is healthy,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__011
+56,paraphrase,A,can spoiled silage or a dead animal in fodder poison my cattle,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__096
+57,paraphrase,B,is there any cure once a cow gets bovine TB,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__058
+58,paraphrase,A,how to transport cattle without stressing them,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__025
+59,paraphrase,A,"cow has round hairless patches on skin, is it ringworm and can I catch it",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__088
+60,paraphrase,B,tractor machine that chops and loads paddy straw from the field,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__268
+61,paraphrase,B,does artificial insemination give only male calves or weak calves,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__315
+62,paraphrase,A,why do cows get sick right after calving,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__111
+63,paraphrase,B,how to tell how dehydrated my calf is from diarrhoea,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__040
+64,paraphrase,B,when should I stop milking a pregnant cow and how to care for her in the last months,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__234
+65,paraphrase,A,home methods to control flies around the cattle shed like neem smoke,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__107
+66,paraphrase,A,is there a vaccine for leptospirosis in cows,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__176
+67,paraphrase,A,which cattle diseases have no vaccine,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__074
+68,paraphrase,B,can I feed green sugarcane tops to my cows,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__305
+69,paraphrase,B,how long should a newly bought cow be kept separate from my herd,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__026
+70,paraphrase,A,how long does ringworm take to heal in calves and how to treat the crusts,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__090
+71,paraphrase,B,"TMR recipe with dry fodder, green fodder and cattle feed for a cow",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__241
+72,paraphrase,A,why does balanced nutrition matter for milk and fertility,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__213
+73,paraphrase,A,where can I buy good quality fodder seeds,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__309
+74,paraphrase,B,how to prevent fatty liver in cows before calving,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__124
+75,paraphrase,B,"cow losing appetite with gangrene on feet and tail tip dropping off, what is it",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__080
+76,paraphrase,A,how to make hay from green fodder and which crops are best,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__258
+77,paraphrase,A,"cow has scabs on her teats, how to treat them",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__158
+78,paraphrase,A,how long does a cow show heat signs and when is the best time to inseminate,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__188
+79,paraphrase,B,what is IBR disease and does it cause abortion in cattle,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__059
+80,paraphrase,A,feed plan for a cow giving 10 litres of milk a day,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__243
+81,paraphrase,B,"what does body condition score 5 mean, is my cow too fat",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__020
+82,paraphrase,A,"placenta not dropped 12 hours after calving, what should I do",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__120
+83,paraphrase,B,what signs of good health to check in a cow before buying her,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__024
+84,paraphrase,A,which are the important indigenous cattle breeds of India and why improve them,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__310
+85,paraphrase,A,"cow bellowing, drooling and aggressive after a dog bite weeks ago",nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__063
+86,paraphrase,B,signs that my cow will calve within the next day,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__197
+87,paraphrase,A,how much green fodder yield per hectare from kharif fodder crops,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__272
+88,paraphrase,B,seed rate and sowing time for hybrid napier slips,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__277
+89,paraphrase,A,what goes wrong when I feed only one or two local feeds to my cows,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__217
+90,paraphrase,B,why are body shape and milk fat measured when selecting bulls,nddb_good_dairy_husbandry_handbook,nddb_good_dairy_husbandry_handbook__316
+91,paraphrase,B,what is dry fodder and how much moisture should it have for storage,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__013
+92,paraphrase,B,"which fodder crops are available in kharif, rabi and summer seasons",dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__035
+93,paraphrase,B,"how do I know if my silage is of good quality, colour and smell",dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__043
+94,paraphrase,A,why is colostrum so important for newborn calves,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__064
+95,paraphrase,A,can stylo grass grow in dry areas with poor soil,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__025
+96,paraphrase,A,best fodder crop combinations for north India,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__017
+97,paraphrase,B,which oil cakes and brans can be used as cattle feed,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__051
+98,paraphrase,B,which crops are best for making silage,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__040
+99,paraphrase,B,"how to grow guinea grass, seed rate and spacing",dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__030
+100,paraphrase,A,how to care for a heifer so she calves early at 2 years,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__059
+101,paraphrase,B,which fodder crops grow well in Andhra Pradesh and Telangana,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__019
+102,paraphrase,B,recommended fodder crops for Gujarat and Maharashtra,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__020
+103,paraphrase,B,which grass grows in waterlogged and flooded land,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__031
+104,paraphrase,B,what are the main ingredients of compound cattle feed,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__006
+105,paraphrase,A,what is the difference between roughage and concentrate feed,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__003
+106,paraphrase,B,why do cows lose weight in early lactation and does bypass fat help,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__073
+107,paraphrase,B,how far can a pregnant cow walk for grazing in her last trimester,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__060
+108,paraphrase,A,when to harvest cowpea fodder and can it be grown all year,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__022
+109,paraphrase,B,why should I store extra fodder and what is a fodder bank,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__039
+110,paraphrase,A,when to sow fodder maize and which varieties are good,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__027
+111,paraphrase,A,why do cattle need copper and other trace minerals,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__069
+112,paraphrase,B,how much milk should a young calf drink and can I use milk replacer,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__065
+113,paraphrase,B,"what should I feed a cow right after calving, warm gruel",dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__062
+114,paraphrase,A,how does UMMB lick block help digestion of straw,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__070
+115,paraphrase,A,how much moringa green fodder can I feed my cow daily,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__036
+116,paraphrase,B,how much compound cattle feed per litre of milk for small and large buffaloes,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__007
+117,paraphrase,A,ratio of legume and non legume green fodder for dairy cattle,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__047
+118,paraphrase,A,can compound cattle feed composition change by region and season,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__005
+119,paraphrase,A,step by step procedure for making silage in a trench silo,dahd_3fs_sustainable_dairy,dahd_3fs_sustainable_dairy__041
+120,paraphrase,A,"how to prevent food infections from animals, raw milk and vegetables",dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__016
+121,paraphrase,A,how do animals and people share diseases in daily life,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__004
+122,paraphrase,B,when should my dog get its first rabies vaccine,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__043
+123,paraphrase,B,what is biosecurity on a livestock farm,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__061
+124,paraphrase,A,why is bird flu and animal influenza dangerous for people,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__029
+125,paraphrase,B,how to properly wash hands after handling animals,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__045
+126,paraphrase,A,how to protect my family from flu that comes from animals,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__035
+127,paraphrase,A,how many human diseases come from animals,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__002
+128,paraphrase,B,can E coli from cattle make people sick,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__010
+129,paraphrase,B,how to stay safe around animals at fairs and farms,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__064
+130,paraphrase,B,what is anthrax and how does it affect animals and people,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__046
+131,paraphrase,B,why should children not touch raw chicken and raw milk,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__009
+132,paraphrase,B,signs of rabies in a dog or wild animal,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__039
+133,paraphrase,B,symptoms of salmonella in people after eating contaminated food,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__014
+134,paraphrase,A,"signs of bird flu in my poultry, purple comb and soft eggs",dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__031
+135,paraphrase,B,can I get Q fever from touching a newborn calf or placenta,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__019
+136,paraphrase,B,what are foodborne diseases that come from animals,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__006
+137,paraphrase,B,how to prevent worm infection from pork meat,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__021
+138,paraphrase,A,which animals spread brucellosis to humans,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__052
+139,paraphrase,A,how to keep my family safe from diseases from pets and farm animals,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__060
+140,paraphrase,B,why is brucellosis dangerous for humans,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__053
+141,paraphrase,A,symptoms of Q fever in people and how it spreads,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__018
+142,paraphrase,A,what is trichinosis and how do people get it,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__020
+143,paraphrase,B,how to stop disease coming to my farm from visitors,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__063
+144,paraphrase,A,what to do with a dead animal that had an infectious disease,dahd_zoonotic_diseases_booklet,dahd_zoonotic_diseases_booklet__051
+145,paraphrase,A,"what percentage of green fodder, dry fodder and concentrate should be in a cow's diet",icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__020
+146,paraphrase,B,how to keep cows cool during hot summer,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__041
+147,paraphrase,A,why is artificial insemination better for upgrading local cattle,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__038
+148,paraphrase,B,how to grow azolla as cheap cattle feed,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__029
+149,paraphrase,A,which districts is the Gir cow from and which are milk breeds,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__008
+150,paraphrase,B,what ingredients can be used as mineral and vitamin source in concentrate,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__023
+151,paraphrase,A,what is a conventional cattle shed with neck chains,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__018
+152,paraphrase,A,why use area specific mineral mixture,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__030
+153,paraphrase,B,vaccination schedule for black quarter and anthrax,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__033
+154,paraphrase,B,how much feed for a buffalo giving more than 10 litres milk,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__021
+155,paraphrase,B,advantages of loose housing for cattle in dry regions,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__017
+156,paraphrase,A,"how do I know my cow is in heat, standing to be mounted",icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__039
+157,paraphrase,B,what types of dairy barn are there,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__015
+158,paraphrase,A,extra concentrate for a cow in the last three months of pregnancy,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__040
+159,paraphrase,B,why does good housing give safe and quality milk,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__014
+160,paraphrase,A,difference between indigenous and crossbred cows for milk,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__010
+161,paraphrase,A,how to treat straw with urea to improve its nutrition,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__028
+162,paraphrase,B,what to do with a newborn calf if it is cold and the umbilical cord,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__036
+163,paraphrase,B,what types of hay are there and why is low moisture needed,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__027
+164,paraphrase,A,how much milk does a Jersey cross cow give and fat percentage,icrisat_dairy_farming_practices,icrisat_dairy_farming_practices__011
+165,paraphrase,B,how do germs get inside the udder into milk,dahd_hygienic_milk,dahd_hygienic_milk__006
+166,paraphrase,B,how to stop dust and dirt in the milking shed getting into milk,dahd_hygienic_milk,dahd_hygienic_milk__012
+167,paraphrase,A,hygiene rules for the person milking the cows,dahd_hygienic_milk,dahd_hygienic_milk__016
+168,paraphrase,A,why does milk spoil within a few hours at room temperature,dahd_hygienic_milk,dahd_hygienic_milk__037
+169,paraphrase,A,how dirty milk buckets and cans contaminate milk,dahd_hygienic_milk,dahd_hygienic_milk__013
+170,paraphrase,B,lab test to check if salt is added to milk,dahd_hygienic_milk,dahd_hygienic_milk__024
+171,paraphrase,B,how to clean milk cans and bulk tanks,dahd_hygienic_milk,dahd_hygienic_milk__014
+172,paraphrase,A,what is clean milk,dahd_hygienic_milk,dahd_hygienic_milk__004
+173,paraphrase,A,where does contamination of milk come from on the farm,dahd_hygienic_milk,dahd_hygienic_milk__005
+174,paraphrase,B,how to detect mastitis early with the California mastitis test,dahd_hygienic_milk,dahd_hygienic_milk__032
+175,paraphrase,B,is iodine teat dip safe and should I dry teats with paper or cloth,dahd_hygienic_milk,dahd_hygienic_milk__035
+176,paraphrase,A,how to clean teats before milking to keep milk clean,dahd_hygienic_milk,dahd_hygienic_milk__009
+177,paraphrase,A,why dip teats after milking,dahd_hygienic_milk,dahd_hygienic_milk__034
+178,paraphrase,A,lab test to find vanaspati or formalin mixed in milk,dahd_hygienic_milk,dahd_hygienic_milk__023
+179,paraphrase,B,how to detect adulteration in milk at home,dahd_hygienic_milk,dahd_hygienic_milk__022
+180,paraphrase,B,how to sanitize milking machines and why bacteria grow in stored milk,dahd_hygienic_milk,dahd_hygienic_milk__020
+181,paraphrase,B,can milk cause food poisoning if not handled properly,dahd_hygienic_milk,dahd_hygienic_milk__036
+182,paraphrase,A,should I clip the hair around my cow's udder for cleaner milk,dahd_hygienic_milk,dahd_hygienic_milk__010
+183,paraphrase,B,"what are the types of fodder, dry, green and concentrate",dahd_fodder_brochure,dahd_fodder_brochure__003
+184,paraphrase,A,"which fodder crops are grown in Punjab, Haryana and UP",dahd_fodder_brochure,dahd_fodder_brochure__007
+185,paraphrase,A,"what are energy, protein and mineral concentrate feeds",dahd_fodder_brochure,dahd_fodder_brochure__005
+186,paraphrase,A,why is green fodder like napier and guinea grass cheap nutrition,dahd_fodder_brochure,dahd_fodder_brochure__002
+187,paraphrase,B,"which fodder crop mixes grow in Karnataka, Kerala and Tamil Nadu",dahd_fodder_brochure,dahd_fodder_brochure__009
+188,paraphrase,B,"which fodder crops are grown in Bihar, Odisha and West Bengal",dahd_fodder_brochure,dahd_fodder_brochure__010
+189,paraphrase,B,what all counts as fodder for animals,dahd_fodder_brochure,dahd_fodder_brochure__001
+190,paraphrase,B,what can I feed instead of green fodder when land is limited,dahd_fodder_brochure,dahd_fodder_brochure__012
+191,paraphrase,A,what is the objective of the National Livestock Mission entrepreneurship scheme,dahd_nlm_brochure,dahd_nlm_brochure__001
+192,paraphrase,B,how much subsidy for starting a rural poultry hatchery under NLM,dahd_nlm_brochure,dahd_nlm_brochure__004
+193,paraphrase,A,who is eligible to apply for the National Livestock Mission scheme,dahd_nlm_brochure,dahd_nlm_brochure__003
+194,paraphrase,A,how to apply online for National Livestock Mission subsidy,dahd_nlm_brochure,dahd_nlm_brochure__010
+195,paraphrase,B,subsidy amount for starting a pig breeding farm,dahd_nlm_brochure,dahd_nlm_brochure__007
+196,paraphrase,A,what business activities get support under the livestock mission,dahd_nlm_brochure,dahd_nlm_brochure__002
+197,paraphrase,B,what are the three options in the animal husbandry Kisan credit card and their limits,dahd_kcc_brochure,dahd_kcc_brochure__001
+198,paraphrase,A,can a tenant goat or poultry farmer get a KCC loan for feed and vet costs,dahd_kcc_brochure,dahd_kcc_brochure__002
+199,paraphrase,B,how to apply for animal husbandry KCC and how many days the bank takes,dahd_kcc_brochure,dahd_kcc_brochure__004
+200,paraphrase,A,at what temperature should vaccines be stored in the fridge,nddb_sop_vaccination_eartagging,nddb_sop_vaccination_eartagging__001
+201,paraphrase,A,which ear and where should the ear tag be put on cattle,nddb_sop_vaccination_eartagging,nddb_sop_vaccination_eartagging__010
+202,paraphrase,A,at what age should crossbred cattle get the theileriosis vaccine,nddb_sop_vaccination_eartagging,nddb_sop_vaccination_eartagging__007
+203,paraphrase,A,how much reconstituted theileria vaccine per animal and how fast to use it,nddb_sop_vaccination_eartagging,nddb_sop_vaccination_eartagging__009
+204,paraphrase,A,how to thaw and prepare the vaccine from liquid nitrogen,nddb_sop_vaccination_eartagging,nddb_sop_vaccination_eartagging__008
+205,paraphrase,B,how to keep vaccines cold while transporting them,nddb_sop_vaccination_eartagging,nddb_sop_vaccination_eartagging__002
+206,paraphrase,A,how much milk does a Murrah buffalo give and how to recognise it,breed_profiles,breed_profiles__001
+207,paraphrase,B,what does a Sahiwal cow look like and where does it come from,breed_profiles,breed_profiles__002
+208,paraphrase,B,how to identify a Gir cow by its horns and ears,breed_profiles,breed_profiles__003
+209,paraphrase,B,is Red Sindhi cow common in villages and how much milk does it give,breed_profiles,breed_profiles__004
+210,paraphrase,B,is Kankrej a milk breed or draught breed,breed_profiles,breed_profiles__006
+211,paraphrase,B,where are Ongole cattle from and are they good milkers,breed_profiles,breed_profiles__008
+212,paraphrase,B,is an HF cross cow good for hot areas,breed_profiles,breed_profiles__009
+213,paraphrase,A,how much more milk does a Jersey cross give than a local cow,breed_profiles,breed_profiles__010
+214,paraphrase,B,which breed should I choose for a hot dry area with little feed,breed_profiles,breed_profiles__011
+215,paraphrase,B,what is pneumonia in calves and why is it dangerous,calf_pneumonia,calf_pneumonia__001
+216,paraphrase,B,"calf coughing, breathing fast with fever and runny nose",calf_pneumonia,calf_pneumonia__002
+217,paraphrase,B,"why do calves get pneumonia, crowding and poor ventilation",calf_pneumonia,calf_pneumonia__003
+218,paraphrase,A,what to do if my calf has pneumonia,calf_pneumonia,calf_pneumonia__004
+219,paraphrase,A,how to prevent pneumonia in young calves,calf_pneumonia,calf_pneumonia__005
+220,paraphrase,B,what symptoms in my cow mean I must call the vet immediately,emergency_signs,emergency_signs__001
+221,paraphrase,B,what should I do while waiting for the vet to arrive,emergency_signs,emergency_signs__002
+222,paraphrase,B,what does livestock insurance under NLM cover,livestock_insurance,livestock_insurance__001
+223,paraphrase,A,how much premium does the farmer pay for cattle insurance,livestock_insurance,livestock_insurance__003
+224,paraphrase,A,how to apply for cattle insurance and what value is insured,livestock_insurance,livestock_insurance__004
+225,paraphrase,A,"what to do if my insured cow dies, how to claim",livestock_insurance,livestock_insurance__005
+226,paraphrase,B,what are the signs of lumpy skin disease,lumpy_skin_disease,lumpy_skin_disease__003
+227,paraphrase,B,what to do when a cow has lumpy skin disease,lumpy_skin_disease,lumpy_skin_disease__004
+228,paraphrase,B,which vaccine is used against lumpy skin disease,lumpy_skin_disease,lumpy_skin_disease__005
+229,paraphrase,B,what details and photos do I need to list my cow for sale on the app,marketplace_policy_listing,marketplace_policy_listing__002
+230,paraphrase,B,can I list a sick cow or one for slaughter on the marketplace,marketplace_policy_listing,marketplace_policy_listing__003
+231,paraphrase,B,how can a buyer check the cow before paying,marketplace_policy_listing,marketplace_policy_listing__004
+232,paraphrase,B,when does the seller get the money after selling a cow on the platform,marketplace_policy_payment,marketplace_policy_payment__001
+233,paraphrase,A,how to avoid being cheated when buying a cow online,marketplace_policy_payment,marketplace_policy_payment__002
+234,paraphrase,B,what if the cow I bought is not pregnant as promised,marketplace_policy_payment,marketplace_policy_payment__003
+235,paraphrase,B,common reasons why a cow suddenly gives less milk,milk_drop_causes,milk_drop_causes__001
+236,paraphrase,A,what should I check first when milk drops,milk_drop_causes,milk_drop_causes__002
+237,paraphrase,B,what is the mobile veterinary unit and who comes in it,mobile_veterinary_units_1962,mobile_veterinary_units_1962__001
+238,paraphrase,A,how to call the animal ambulance helpline,mobile_veterinary_units_1962,mobile_veterinary_units_1962__002
+239,paraphrase,A,what services does the mobile vet van give at home and is it free,mobile_veterinary_units_1962,mobile_veterinary_units_1962__003
+240,paraphrase,B,which law covers transporting cattle by road,transport_rules_cattle,transport_rules_cattle__001
+241,paraphrase,B,what certificate is needed before transporting cattle,transport_rules_cattle,transport_rules_cattle__002
+242,paraphrase,A,do I need a permit to take my cattle to another state,transport_rules_cattle,transport_rules_cattle__005
+243,exact_term,B,1962 animal helpline number,mobile_veterinary_units_1962|emergency_signs|lumpy_skin_disease,
+244,exact_term,A,FMD vaccine schedule,nddb_good_dairy_husbandry_handbook|nddb_sop_vaccination_eartagging|icrisat_dairy_farming_practices,
+245,exact_term,A,HS vaccine for buffalo,nddb_good_dairy_husbandry_handbook|nddb_sop_vaccination_eartagging|icrisat_dairy_farming_practices,
+246,exact_term,B,black quarter vaccine age,nddb_good_dairy_husbandry_handbook|nddb_sop_vaccination_eartagging|icrisat_dairy_farming_practices,
+247,exact_term,A,brucella vaccine age,nddb_good_dairy_husbandry_handbook|nddb_sop_vaccination_eartagging|icrisat_dairy_farming_practices,
+248,exact_term,A,theileriosis vaccine,nddb_sop_vaccination_eartagging|nddb_good_dairy_husbandry_handbook|icrisat_dairy_farming_practices,
+249,exact_term,B,UMMB block,dahd_3fs_sustainable_dairy|nddb_good_dairy_husbandry_handbook,
+250,exact_term,A,KCC loan limit,dahd_kcc_brochure,
+251,exact_term,B,NLM poultry subsidy,dahd_nlm_brochure,
+252,exact_term,B,Murrah milk yield,breed_profiles|nddb_good_dairy_husbandry_handbook|icrisat_dairy_farming_practices,
+253,exact_term,B,Gir cow milk per lactation,breed_profiles|nddb_good_dairy_husbandry_handbook|icrisat_dairy_farming_practices,
+254,exact_term,A,Ongole cattle,breed_profiles|icrisat_dairy_farming_practices|nddb_good_dairy_husbandry_handbook,
+255,exact_term,B,IBR disease,nddb_good_dairy_husbandry_handbook,
+256,exact_term,A,Johne's disease,nddb_good_dairy_husbandry_handbook,
+257,exact_term,A,surra disease,nddb_good_dairy_husbandry_handbook,
+258,exact_term,B,babesiosis symptoms,nddb_good_dairy_husbandry_handbook,
+259,exact_term,A,ketosis in cows,nddb_good_dairy_husbandry_handbook|dahd_3fs_sustainable_dairy,
+260,exact_term,A,GarbhaMin bolus,nddb_good_dairy_husbandry_handbook,
+261,exact_term,B,Lumpi-ProVacInd vaccine,lumpy_skin_disease,
+262,exact_term,B,Rule 47 transport certificate,transport_rules_cattle,
+263,exact_term,B,California mastitis test,dahd_hygienic_milk|nddb_good_dairy_husbandry_handbook,
+264,exact_term,B,KFD monkey fever,nddb_good_dairy_husbandry_handbook,
+265,exact_term,A,CCHF virus,nddb_good_dairy_husbandry_handbook,
+266,exact_term,B,Q fever,dahd_zoonotic_diseases_booklet,
+267,exact_term,A,trichinosis,dahd_zoonotic_diseases_booklet,
+268,exact_term,A,udyamimitra portal,dahd_nlm_brochure,
+269,exact_term,B,15 percent premium livestock insurance,livestock_insurance,
+270,exact_term,A,azolla feed,dahd_fodder_brochure|icrisat_dairy_farming_practices,
+271,exact_term,A,berseem fodder,dahd_3fs_sustainable_dairy|dahd_fodder_brochure|icrisat_dairy_farming_practices|nddb_good_dairy_husbandry_handbook,
+272,exact_term,B,TMR feeding,nddb_good_dairy_husbandry_handbook|dahd_3fs_sustainable_dairy,
+273,out_of_scope,A,which tractor is best for a small farm,none,
+274,out_of_scope,A,best pesticide for cotton bollworm,none,
+275,out_of_scope,B,what is the weather today,none,
+276,out_of_scope,B,when will the next PM Kisan installment come,none,
+277,out_of_scope,A,today's gold price,none,
+278,out_of_scope,B,how to start fish farming in a pond,none,
+279,out_of_scope,A,cricket score today,none,
+280,out_of_scope,A,SBI car loan interest rate,none,
+281,out_of_scope,A,tomato price in the mandi today,none,
+282,out_of_scope,A,how to grow mango trees,none,
+283,out_of_scope,B,best mobile recharge plan,none,
+284,out_of_scope,A,how to apply for a ration card,none,
+285,out_of_scope,B,medicine for my child's fever,none,
+286,out_of_scope,A,crop insurance for paddy under PMFBY,none,
+287,out_of_scope,A,subsidy for bee keeping,none,
+288,out_of_scope,B,how to fix a punctured tractor tyre,none,
+289,out_of_scope,B,solar water pump subsidy,none,
+290,out_of_scope,A,electricity bill complaint number,none,
+291,out_of_scope,B,silk worm rearing,none,
+292,out_of_scope,A,how to open a bank account,none,
+293,out_of_scope,B,wheat sowing time,none,
+294,out_of_scope,B,drip irrigation subsidy,none,
+295,out_of_scope,B,chicken biryani recipe,none,
+296,out_of_scope,B,rain forecast this week,none,
+297,out_of_scope,A,price of DAP fertilizer,none,
+298,out_of_scope,B,how to train a dog,none,
+299,out_of_scope,B,vaccine for goat kids,none,
+300,out_of_scope,A,how to grow paddy in sri method,none,
