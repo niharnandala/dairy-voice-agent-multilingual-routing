@@ -7,6 +7,7 @@ from sentence_transformers import SentenceTransformer
 
 from app import config
 from app.db.connection import get_farm_connection
+from app.timing import timer
 
 CANDIDATES = 20       # how many chunks each search hands to the merge
 TOP_K = 3             # how many chunks finally go to the AI, the test can ask for more
@@ -21,22 +22,29 @@ model = SentenceTransformer(config.EMBEDDING_MODEL)
 
 
 def search_knowledge(question, top_k=TOP_K):
-    conn = get_farm_connection()
+    with timer("open connection"):
+        conn = get_farm_connection()
 
-    question_vector = embed_question(question)
-    meaning_results = meaning_search(conn, question_vector, CANDIDATES)   # closest in meaning
-    keyword_results = keyword_search(conn, question, CANDIDATES)          # sharing exact words
+    with timer("embed question"):
+        question_vector = embed_question(question)
+    with timer("meaning search"):
+        meaning_results = meaning_search(conn, question_vector, CANDIDATES)   # closest in meaning
+    with timer("keyword search"):
+        keyword_results = keyword_search(conn, question, CANDIDATES)          # sharing exact words
 
     # merge both lists by score..then keep only the best top_k
-    best_ids = merge_by_score(meaning_results, keyword_results, MEANING_WEIGHT)[:top_k]
-    chunks = fetch_chunks(conn, best_ids)
+    with timer("merge scores"):
+        best_ids = merge_by_score(meaning_results, keyword_results, MEANING_WEIGHT)[:top_k]
+    with timer("fetch chunks"):
+        chunks = fetch_chunks(conn, best_ids)
 
     # i keep how close each chunk was in meaning, the "i don't know" check will need it
     similarity = dict(meaning_results)
     for chunk in chunks:
         chunk["similarity"] = round(similarity.get(chunk["id"], 0), 3)
 
-    conn.close()
+    with timer("close connection"):
+        conn.close()
     return chunks
 
 

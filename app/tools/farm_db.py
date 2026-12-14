@@ -1,6 +1,7 @@
 import re
 
 from app.db.connection import get_farm_connection
+from app.timing import timer
 
 
 
@@ -47,7 +48,8 @@ def check_sql(sql):
 
 def run_query(sql,farmer_id,max_rows=200):
     #step-1 is to do a safety check, if it fails nothing touches the database
-    ok,reason=check_sql(sql)
+    with timer("check_sql"):
+        ok,reason=check_sql(sql)
     if not ok:
         return {"ok":False,"error":reason}
 
@@ -55,21 +57,26 @@ def run_query(sql,farmer_id,max_rows=200):
 
     clean = sql.strip().rstrip(";")
     wrapped = "select * from (" + clean + ") as q limit " + str(max_rows + 1)
-    conn=get_farm_connection()
+    with timer("open connection"):
+        conn=get_farm_connection()
 
     try:
         cur=conn.cursor()
 
         #step -3 i am setting the farmer_id for this sesssion, so that it can only fetch the data from this user only but no info from other farmer
         #the app.farmer_id comes from the code .AI doesnot passes it
-        cur.execute("select set_config('app.farmer_id',%s,true)",(farmer_id,))
+        with timer("set farmer lock"):
+            cur.execute("select set_config('app.farmer_id',%s,true)",(farmer_id,))
 
         #step -4 : a query that takes more than 5 sec get stopped
-        cur.execute("set local statement_timeout=5000")
+        with timer("set timeout"):
+            cur.execute("set local statement_timeout=5000")
 
         #step 5 , run the AI's query
-        cur.execute(wrapped)
-        rows=cur.fetchall()
+        with timer("run query"):
+            cur.execute(wrapped)
+        with timer("fetch rows"):
+            rows=cur.fetchall()
         columns=[col[0] for col in cur.description]
 
         cut = len(rows) > max_rows
@@ -80,4 +87,5 @@ def run_query(sql,farmer_id,max_rows=200):
 
     finally:
         # closing ends the transaction, so the farmer id is gone and cannot leak to the next call
-        conn.close()
+        with timer("close connection"):
+            conn.close()
